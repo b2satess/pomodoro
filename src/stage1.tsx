@@ -1,6 +1,5 @@
 import { useState, useEffect } from "react";
 
-// 1. 正しい型の定義（STEPS配列や関数で使えるように設定）
 type StepType = 'workOut' | 'rest' | 'stretch';
 
 type Step = {
@@ -9,7 +8,6 @@ type Step = {
   type: StepType;
 };
 
-// 2. 配列に型（Step[]）を適用
 const STEPS: Step[] = [
   { name: 'JUMPING SQUATS', duration: 3, type: 'workOut' },
   { name: 'REST', duration: 2, type: 'rest' },
@@ -59,6 +57,4 @@ export default function Countdown() {
       </button>
     </div>
   );
-}git add .
-git commit -m "Fix typescript compilation errors"
-git push origin main
+}
